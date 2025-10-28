@@ -254,8 +254,3 @@ Only run against systems you own or are explicitly authorized to test. Many task
 
 ---
 
-## License
-
-Add your preferred license here (e.g., MIT).
-
----
